@@ -128,10 +128,21 @@ export const projects = [
     kind: 'ANDROID APP + WEB',
     name: 'VOIDPOP',
     tone: 'c',
-    body: 'Movie and series discovery on Android and the web, built around Void Verdicts and community comments.',
-    tags: ['Android', 'Web'],
+    body: 'Anime, manga and novel tracker on Android and the web, built around Void Verdicts, tier badges, and a social feed.',
+    tags: ['React Native', 'Expo', 'React', 'Firebase'],
     link: null,
     status: 'Completed',
+  },
+  {
+    no: '04',
+    year: '2026',
+    kind: 'ANDROID APP',
+    name: 'BUDGET BEE',
+    tone: 'a',
+    body: 'Personal finance manager with Tally-style accounting: ledgers per contact, Rokad and Journal entries, debtor/creditor tracking, and PDF/Excel/CSV export.',
+    tags: ['React Native', 'Expo', 'Supabase'],
+    link: null,
+    status: 'In use',
   },
 ];
 
